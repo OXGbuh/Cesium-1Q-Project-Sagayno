@@ -1,0 +1,128 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(188, 204, 220);
+
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0)
+}
+
+.Navbar p {
+    color: blue;
+    margin-left: 600px;
+}
+
+.Header {
+    background-color: rgb(154, 166, 178);
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Header img {
+    height: 40px;
+}
+
+.Header h1 {
+    display: flex;
+    align-self: center;
+}
+
+.Navbar {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.navactive a {
+    color: rgb(255, 255, 255);
+    text-decoration: underline;
+}
+
+.Section1 img {
+    text-align: center;
+    width: 1500px;
+    height: 650px;
+}
+
+.Section1 h2 {
+    display: flex;
+    align-self: center;
+    margin-left: 6.5in;
+}
+
+.Section2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.Section2 img {
+    display: flex;
+    width: 500px;
+    height: 300px;
+    margin-bottom: 2cm;
+}
+
+.Section2 p{
+    display: flex;
+    align-self: center;
+    text-align:justify;
+    font-size: x-large;
+
+}
+
+.Section3 {
+    display: flex;
+    justify-content: left;
+    align-items: flex-end;
+    gap: 20px;
+
+}
+
+.Section3 img {
+    width: 500px;
+    height: 300px;
+}
+
+.Section3 p {
+    display: flex;
+    align-self: center;
+    text-align: justify;
+    font-size: x-large;
+}
+
+.classsched {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.Section4{
+    position: absolute;
+    top: 120px;
+    right:500px;
+}
+
+.Section4 ul{
+    font-size: large;
+}
+
+.Section5 {
+    position:absolute;
+    bottom: 100px;
+    right: 100px;
+}
+
+.Section5 p{
+    display: flex;
+    align-self: center;
+    text-align: justify;
+    font-size: x-large;
+}
+
+
